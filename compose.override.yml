@@ -3,7 +3,7 @@ services:
   fcp-sfd-comms-publisher-stub:
     ports:
       - '3008:3008'
-      - '9008:9229'
+      - '127.0.0.1:9008:9229'
     networks:
       - fcp-sfd
 

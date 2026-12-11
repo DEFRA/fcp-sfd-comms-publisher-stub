@@ -74,6 +74,13 @@ Run the container in `development` mode:
 npm run docker:dev
 ```
 
+### Debugging
+
+- Native `npm run dev:debug`: `127.0.0.1:9229`
+- Docker `npm run docker:dev`: `127.0.0.1:9008:9229` (container port `9229`)
+
+The inspector has no authentication. Host bindings remain localhost-only.
+
 ### Testing
 
 To test the application run:

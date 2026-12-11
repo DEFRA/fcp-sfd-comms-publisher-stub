@@ -16,7 +16,7 @@
 
 ### Development
 - **Watch mode (file changes)**: `npm run dev`
-- **Debug mode**: `npm run dev:debug` (debugger on 0.0.0.0:9229)
+- **Debug mode**: native `npm run dev:debug` uses `127.0.0.1:9229`; Docker publishes `127.0.0.1:9008:9229`
 - **Build Docker image**: `npm run dev:build` or `docker compose build`
 - **Run in container**: `npm run docker:dev` or `docker compose up`
 
@@ -103,7 +103,7 @@ This is a **stub service for simulating message publishing** in the Defra Food C
 ### Docker
 - **Development image**: `defradigital/node-development:2.9.0-node24.10.0`
 - **Production image**: `defradigital/node:2.9.0-node24.10.0`
-- **Port**: 3008 (development), 9229 (debug)
+- **Port**: 3008 (development), `127.0.0.1:9008` for Docker debugging (container `9229`)
 - **Health check**: Provided by `hapi-pulse` plugin
 - **Compose override**: `compose.override.yml` for local development overrides
 
